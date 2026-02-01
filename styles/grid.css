@@ -1,0 +1,71 @@
+/* GRID LAYOUT */
+.saree-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+/* CARD */
+.saree-card {
+  position: relative; /* REQUIRED */
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+}
+
+.saree-card:hover {
+  transform: translateY(-4px);
+}
+
+/* IMAGE */
+.saree-card img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+}
+
+/* ✅ SELECT BUTTON ONLY (NOT REMOVE BUTTON) */
+.saree-card button:not(.remove-btn) {
+  width: calc(100% - 20px);
+  margin: 10px;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+/* LIKE TEXT */
+.saree-card p {
+  font-size: 15px;
+  margin: 8px 0;
+  text-align: center;
+  font-weight: 500;
+}
+
+/* ❌ VERY SMALL REMOVE ICON — TOP RIGHT OF EVERY CARD */
+.remove-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  font-size: 14px;
+  line-height: 18px;
+  text-align: center;
+  cursor: pointer;
+  z-index: 10;
+  opacity: 0.7;
+}
+
+.remove-btn:hover {
+  opacity: 1;
+  background: #d11a2a;
+}
